@@ -1,30 +1,36 @@
 # Gen AI APIs for Practical Applications — Learning Index
 
-This module introduces the practical concepts required to integrate Generative AI services into software applications.
+## Official topic sequence
+
+This sequence is based on the topics provided for this module. We will follow it in order, one topic at a time, without adding or substituting topics.
+
+| # | Topic | Status |
+|---|---|---|
+| 1 | What is Gen AI? | Not started |
+| 2 | History and future of Gen AI | Not started |
+| 3 | Applications of Gen AI | Not started |
+| 4 | Ethical concerns of Gen AI | Not started |
+| 5 | Available Gen AI Application Programming Interfaces | Not started |
+| 6 | Best practices for using Gen AI | Not started |
+| 7 | Generating Images with Gen AI | Not started |
+| 8 | Generating Text with Gen AI | Not started |
+| 9 | Integration of Gen AI | Not started |
+| 10 | Creating a Gen AI chatbot | Not started |
+| 11 | Course summary, key takeaways and confusion topics | Not started |
 
 ## Learning approach
 
-- Learn one lesson at a time.
-- Use ShopSphere as the running business example.
-- Connect API concepts to application architecture and the TDLC.
-- Complete the knowledge check at the end of each lesson.
-- Build and update these notes as you progress.
+- Follow the official sequence above.
+- Study one topic at a time and in depth.
+- Use practical examples, including ShopSphere where useful.
+- Connect relevant concepts to application architecture and the Technology Delivery Lifecycle (TDLC).
+- Add lesson documentation as each topic is taught.
+- Include a knowledge check at the end of each topic.
 
-## Lesson sequence
+## Supplementary orientation note
 
-1. [Understanding Generative AI APIs](01-understanding-generative-ai-apis.md) — completed lesson notes.
-2. Anatomy of a request and response: messages, instructions, input, output and tokens.
-3. Authentication, API keys, endpoints and environment configuration.
-4. Model selection and provider considerations.
-5. Prompt design: system instructions, user input and context.
-6. Generation parameters: context windows, temperature and output limits.
-7. Streaming and synchronous responses.
-8. Structured outputs and JSON.
-9. Tool/function calling and connecting business systems.
-10. Errors, retries, rate limits and reliability.
-11. Latency, usage, cost and observability.
-12. Security, privacy, safety and responsible integration.
-13. Testing, deployment, versioning and production operations.
-14. Module summary and practical assignment.
+[Understanding Generative AI APIs](01-understanding-generative-ai-apis.md) was created as an initial orientation before the official topic list was provided. It is supplementary material, not a replacement for Topic 1 and not an additional item in the official sequence.
 
-The sequence may be refined as lessons progress; each lesson will be documented here.
+## Module completion
+
+The module will be considered covered when all 11 official topics have been taught and documented. A practical assignment or revision activity can be added after the final topic if requested.
