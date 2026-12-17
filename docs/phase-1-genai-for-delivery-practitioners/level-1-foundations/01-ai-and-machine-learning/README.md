@@ -11,8 +11,8 @@ This folder contains the ten-part foundation module.
 5. [Regression](05-regression.md)
 6. [Classification](06-classification.md)
 7. [Clustering](07-clustering.md)
-8. Linear Regression, Logistic Regression, Decision Tree — next
-9. Ensemble Learning
+8. [Linear Regression, Logistic Regression, Decision Tree](08-linear-regression-logistic-regression-decision-tree.md)
+9. Ensemble Learning — next
 10. Summary, key takeaways, and areas needing more focus
 
 ## How to study each lesson
