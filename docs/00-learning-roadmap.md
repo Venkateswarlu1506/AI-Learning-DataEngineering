@@ -26,8 +26,8 @@ Study the curriculum in order. For each topic, understand the business problem, 
 | 5 | Regression | Documented |
 | 6 | Classification | Documented |
 | 7 | Clustering | Documented |
-| 8 | Linear Regression, Logistic Regression, Decision Tree | Next |
-| 9 | Ensemble Learning | Not started |
+| 8 | Linear Regression, Logistic Regression, Decision Tree | Documented |
+| 9 | Ensemble Learning | Next |
 | 10 | Summary, key takeaways, and areas for further focus | Not started |
 
 ## Running business example: ShopSphere
