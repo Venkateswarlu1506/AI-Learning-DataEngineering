@@ -23,8 +23,8 @@ Study the curriculum in order. For each topic, understand the business problem, 
 | 2 | Understanding ML | Documented |
 | 3 | History of ML | Documented |
 | 4 | Supervised and Unsupervised Learning | Documented |
-| 5 | Regression | Next |
-| 6 | Classification | Not started |
+| 5 | Regression | Documented |
+| 6 | Classification | Next |
 | 7 | Clustering | Not started |
 | 8 | Linear Regression, Logistic Regression, Decision Tree | Not started |
 | 9 | Ensemble Learning | Not started |
