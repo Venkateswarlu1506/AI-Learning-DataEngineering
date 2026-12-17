@@ -8,8 +8,8 @@ This folder contains the ten-part foundation module.
 2. [Understanding Machine Learning](02-understanding-machine-learning.md)
 3. [History of Machine Learning](03-history-of-machine-learning.md)
 4. [Supervised and Unsupervised Learning](04-supervised-and-unsupervised-learning.md)
-5. Regression — upcoming
-6. Classification
+5. [Regression](05-regression.md)
+6. Classification — next
 7. Clustering
 8. Linear Regression, Logistic Regression, Decision Tree
 9. Ensemble Learning
