@@ -5,7 +5,7 @@ This phase builds practical foundations for understanding, evaluating, and deliv
 ## Level 1 — Foundations
 
 1. [AI and Machine Learning](level-1-foundations/01-ai-and-machine-learning/README.md)
-2. Gen AI APIs for Practical Applications: An Introduction
+2. [Gen AI APIs for Practical Applications: An Introduction](level-1-foundations/02-genai-apis-practical-applications/README.md)
 3. Gen AI Essentials
 4. Foundational Elements to Start Building TDLC Use Cases
 
