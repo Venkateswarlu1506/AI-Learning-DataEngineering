@@ -6,7 +6,7 @@ This sequence is based on the topics provided for this module. We will follow it
 
 | # | Topic | Status |
 |---|---|---|
-| 1 | What is Gen AI? | Not started |
+| 1 | What is Gen AI? | Completed — documented |
 | 2 | History and future of Gen AI | Not started |
 | 3 | Applications of Gen AI | Not started |
 | 4 | Ethical concerns of Gen AI | Not started |
