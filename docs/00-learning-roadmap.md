@@ -2,7 +2,7 @@
 
 ## Learning method
 
-Study the curriculum in order. For each topic, understand the business problem, the data required, the method's output, its assumptions and limitations, how to evaluate it, and how to operate it responsibly.
+Study the curriculum in order. For each topic, understand the business problem, data required, method's output, assumptions and limitations, evaluation, and responsible operation.
 
 ## Phase 1 — Gen AI for Delivery Practitioners
 
@@ -27,8 +27,8 @@ Study the curriculum in order. For each topic, understand the business problem, 
 | 6 | Classification | Documented |
 | 7 | Clustering | Documented |
 | 8 | Linear Regression, Logistic Regression, Decision Tree | Documented |
-| 9 | Ensemble Learning | Next |
-| 10 | Summary, key takeaways, and areas for further focus | Not started |
+| 9 | Ensemble Learning | Documented |
+| 10 | Summary, key takeaways, and areas for further focus | Next |
 
 ## Running business example: ShopSphere
 
