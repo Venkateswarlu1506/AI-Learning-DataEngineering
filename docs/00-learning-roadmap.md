@@ -25,8 +25,8 @@ Study the curriculum in order. For each topic, understand the business problem, 
 | 4 | Supervised and Unsupervised Learning | Documented |
 | 5 | Regression | Documented |
 | 6 | Classification | Documented |
-| 7 | Clustering | Next |
-| 8 | Linear Regression, Logistic Regression, Decision Tree | Not started |
+| 7 | Clustering | Documented |
+| 8 | Linear Regression, Logistic Regression, Decision Tree | Next |
 | 9 | Ensemble Learning | Not started |
 | 10 | Summary, key takeaways, and areas for further focus | Not started |
 
