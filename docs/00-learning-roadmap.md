@@ -44,3 +44,11 @@ For every use case, consider:
 5. Testing, evaluation, acceptance criteria, and risk.
 6. Deployment, versioning, and rollback.
 7. Monitoring, drift, cost, feedback, and support.
+
+
+## Practice assignment
+
+- [Assignment 01 — AI and Machine Learning Foundations](../assignments/assignment-01-ai-ml-foundations/README.md)
+- [Submission template](../assignments/assignment-01-ai-ml-foundations/submission-template.md)
+
+The assignment is self-paced with no deadline. Complete it when convenient.
