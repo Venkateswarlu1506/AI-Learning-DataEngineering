@@ -11,7 +11,7 @@ Study the curriculum in order. For each topic, understand the business problem, 
 | # | Topic | Status |
 |---|---|---|
 | 1 | AI and Machine Learning | Completed — lessons 1–10 documented |
-| 2 | Gen AI APIs for Practical Applications: An Introduction | In progress — lesson 1 documented |
+| 2 | Gen AI APIs for Practical Applications: An Introduction | Topic sequence provided — ready to begin Topic 1 |
 | 3 | Gen AI Essentials | Not started |
 | 4 | Foundational Elements to Start Building TDLC Use Cases | Not started |
 
