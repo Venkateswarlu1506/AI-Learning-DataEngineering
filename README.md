@@ -38,3 +38,11 @@ docs/
 ```
 
 Additional lesson notes will be added as the curriculum progresses.
+
+
+## Practice assignments
+
+- [Assignment 01 — AI and Machine Learning Foundations](assignments/assignment-01-ai-ml-foundations/README.md)
+- [Assignment 01 — Submission Template](assignments/assignment-01-ai-ml-foundations/submission-template.md)
+
+Assignments are self-paced. Complete them whenever you have time and share your answers for feedback.
