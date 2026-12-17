@@ -10,8 +10,8 @@ Study the curriculum in order. For each topic, understand the business problem, 
 
 | # | Topic | Status |
 |---|---|---|
-| 1 | AI and Machine Learning | In progress |
-| 2 | Gen AI APIs for Practical Applications: An Introduction | Not started |
+| 1 | AI and Machine Learning | Completed — lessons 1–10 documented |
+| 2 | Gen AI APIs for Practical Applications: An Introduction | Next |
 | 3 | Gen AI Essentials | Not started |
 | 4 | Foundational Elements to Start Building TDLC Use Cases | Not started |
 
@@ -28,7 +28,7 @@ Study the curriculum in order. For each topic, understand the business problem, 
 | 7 | Clustering | Documented |
 | 8 | Linear Regression, Logistic Regression, Decision Tree | Documented |
 | 9 | Ensemble Learning | Documented |
-| 10 | Summary, key takeaways, and areas for further focus | Next |
+| 10 | Summary, key takeaways, and areas for further focus | Documented |
 
 ## Running business example: ShopSphere
 
